@@ -11,5 +11,4 @@ mongoose.connect(MONGODB_URI).then(() => {
   app.listen(PORT, () => console.log(`API running on :${PORT}`));
 }).catch((e) => {
   console.error("Mongo connect error", e);
-  process.exit(1);
 });
